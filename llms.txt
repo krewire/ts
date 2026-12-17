@@ -7,10 +7,12 @@
 - MCP Config: https://github.com/krewire/ts/blob/main/.mcp.json
 
 ## Packages
+- `@krewire/config` (`core/config`): typed JSON/env config loader with `${env:NAME}` expansion
 - `@krewire/errors` (`core/errors`): structured `KrewireError`, error codes, causal wrapping
 - `@krewire/env` (`core/env`): typed env reader and `${env:NAME}` secret resolver
 - `@krewire/log` (`core/log`): structured JSON logger with levels and child fields
 - `@krewire/security` (`security/http`): `safePath` traversal guard and `safeUrl` SSRF defense
+- `@krewire/validation` (`security/validation`): schema and field validator (`required`, `minLength`, `isEmail`)
 - `@krewire/http` (`web/http`): typed `fetch` HTTP client with timeout, retries, and SSRF guard
 - `@krewire/ai` (`ai/core`): provider-agnostic LLM types and `parseSSEStream`
 - `@krewire/mcp` (`mcp/client`): lightweight JSON-RPC 2.0 MCP client

@@ -1,0 +1,24 @@
+# Krewire TypeScript (@krewire/*)
+
+> Modular, zero-runtime-dependency TypeScript/JavaScript libraries for the Krewire polyglot SDLC ecosystem (ESM, strict TypeScript, MIT).
+
+- Repository: https://github.com/krewire/ts
+- Agent Guide: https://github.com/krewire/ts/blob/main/AGENTS.md
+- MCP Config: https://github.com/krewire/ts/blob/main/.mcp.json
+
+## Packages
+- `@krewire/errors` (`core/errors`): structured `KrewireError`, error codes, causal wrapping
+- `@krewire/env` (`core/env`): typed env reader and `${env:NAME}` secret resolver
+- `@krewire/log` (`core/log`): structured JSON logger with levels and child fields
+- `@krewire/security` (`security/http`): `safePath` traversal guard and `safeUrl` SSRF defense
+- `@krewire/http` (`web/http`): typed `fetch` HTTP client with timeout, retries, and SSRF guard
+- `@krewire/ai` (`ai/core`): provider-agnostic LLM types and `parseSSEStream`
+- `@krewire/mcp` (`mcp/client`): lightweight JSON-RPC 2.0 MCP client
+- `@krewire/tui-term` (`tui/term`): ANSI styling, `NO_COLOR` detection, sanitization, wrapping
+- `@krewire/tui` (`tui/core`): CLI/TUI `App` router and `PromptIO` components (`intro`, `outro`, `note`, `text`, `confirm`, `select`, `multiselect`, `table`, `progress`, `spinner`, `password`)
+- `@krewire/ui-styles` (`ui/styles`): design tokens, `cx`, `kuiClass`, `toCssVars`
+- `@krewire/ui` (`ui/core`): `el`, `render`, `escapeHtml`, and `button` primitives
+
+## Verification Gates
+- `npm run build` (`tsc -b`)
+- `npm test` (`node --test "*/**/*.test.ts"`)

@@ -1,6 +1,8 @@
 import { createError } from "@krewire/errors";
 import { bold, cyan, dim } from "@krewire/tui-term";
 
+export * from "./prompt.ts";
+
 export interface CommandContext {
   args: string[];
   flags: Record<string, string | boolean>;

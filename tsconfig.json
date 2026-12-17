@@ -9,6 +9,8 @@
     { "path": "ai/core" },
     { "path": "mcp/client" },
     { "path": "tui/term" },
-    { "path": "tui/core" }
+    { "path": "tui/core" },
+    { "path": "ui/styles" },
+    { "path": "ui/core" }
   ]
 }

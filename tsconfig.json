@@ -1,0 +1,12 @@
+{
+  "files": [],
+  "references": [
+    { "path": "core/errors" },
+    { "path": "core/env" },
+    { "path": "core/log" },
+    { "path": "security/http" },
+    { "path": "web/http" },
+    { "path": "ai/core" },
+    { "path": "mcp/client" }
+  ]
+}

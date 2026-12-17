@@ -1,0 +1,18 @@
+{
+  "name": "@krewire/ai",
+  "version": "0.1.0",
+  "description": "Provider-agnostic LLM types and SSE stream parser for Krewire TypeScript",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@krewire/errors": "0.1.0"
+  }
+}

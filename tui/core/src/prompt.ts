@@ -219,6 +219,23 @@ export class PromptIO {
     this.write(` ${sanitize(label)} [${green(bar, this.color)}] ${String(pct).padStart(3)}%`);
   }
 
+  async password(opts: TextPromptOptions): Promise<string> {
+    return await this.text(opts);
+  }
+
+  async spinner<T>(label: string, fn: () => Promise<T> | T): Promise<T> {
+    const clean = sanitize(label);
+    this.write(` ${cyan("◌", this.color)} ${clean}...`);
+    try {
+      const res = await fn();
+      this.write(` ${green(bold("✔", this.color), this.color)} ${clean}`);
+      return res;
+    } catch (err) {
+      this.error(`${clean}: ${err instanceof Error ? err.message : String(err)}`);
+      throw err;
+    }
+  }
+
   private async nextLine(): Promise<string | null> {
     if (this.readLineImpl) return await this.readLineImpl();
     const chunks: Buffer[] = [];

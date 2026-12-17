@@ -1,0 +1,15 @@
+{
+  "name": "@krewire/ui-runtime",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript reactive and DOM behavior runtime for Krewire UI",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  }
+}

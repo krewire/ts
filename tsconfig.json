@@ -13,6 +13,7 @@
     { "path": "tui/term" },
     { "path": "tui/core" },
     { "path": "ui/styles" },
-    { "path": "ui/core" }
+    { "path": "ui/core" },
+    { "path": "ui/runtime" }
   ]
 }

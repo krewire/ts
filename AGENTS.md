@@ -14,8 +14,8 @@ Agent guide for AI coding agents working inside `github.com/krewire/ts` ([https:
 
 - **Zero Third-Party Runtime Dependencies**: All `@krewire/*` packages must rely strictly on Web Standard APIs (`fetch`, `URL`, `crypto`, `ReadableStream`) and Node.js built-ins (`node:*`).
 - **Downward-Only Dependencies**:
-  - `core/*` (`@krewire/errors`, `@krewire/env`, `@krewire/log`) may depend only on Web/Node standard APIs and `@krewire/errors`.
-  - `security/*` (`@krewire/security`) may depend on `core/*`.
+  - `core/*` (`@krewire/config`, `@krewire/errors`, `@krewire/env`, `@krewire/log`) may depend only on Web/Node standard APIs and `@krewire/errors`.
+  - `security/*` (`@krewire/security`, `@krewire/validation`) may depend on `core/*`.
   - `web/*`, `ai/*`, `mcp/*`, `tui/*`, `ui/*` may depend on `core/*`, `security/*`, and lower domain packages within their own layer without cycles.
 - **Strict TypeScript**: `strict: true`, `exactOptionalPropertyTypes: true`, ESM (`NodeNext`), `rewriteRelativeImportExtensions: true`, and full `.d.ts` declaration output.
 

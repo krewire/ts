@@ -20,6 +20,7 @@
 - `@krewire/tui` (`tui/core`): CLI/TUI `App` router and `PromptIO` components (`intro`, `outro`, `note`, `text`, `confirm`, `select`, `multiselect`, `table`, `progress`, `spinner`, `password`)
 - `@krewire/ui-styles` (`ui/styles`): design tokens, `cx`, `kuiClass`, `toCssVars`
 - `@krewire/ui` (`ui/core`): `el`, `render`, `escapeHtml`, and `button` primitives
+- `@krewire/ui-runtime` (`ui/runtime`): browser/client runtime for `.kiw` UI components
 
 ## Verification Gates
 - `npm run build` (`tsc -b`)

@@ -5,32 +5,39 @@ export interface DesignTokens {
   glows: Record<string, string>;
 }
 
-/** Canonical Krewire Brand Palette & Futuristic Design Tokens. */
+/**
+ * Canonical Krewire design token references.
+ *
+ * Values are intentionally not declared here. Every entry resolves to a
+ * custom property owned by the unified Krewire UI design system
+ * (`go.krewire.com/ui/styles`), which keeps Go, TypeScript, and every
+ * workload on a single source of truth.
+ */
 export const defaultTokens: DesignTokens = {
   colors: {
-    bg: "#FAF8F4",
-    bg2: "#F2EDE4",
-    fg: "#0B1F3B",
-    primary: "#39D353",
-    secondary: "#00D1C1",
-    accent: "#FF3B2E",
-    border: "rgba(11, 31, 59, 0.12)",
+    bg: "var(--bg)",
+    bg2: "var(--bg-2)",
+    fg: "var(--fg)",
+    primary: "var(--primary)",
+    secondary: "var(--secondary)",
+    accent: "var(--accent)",
+    border: "var(--border)",
   },
   spacing: {
-    xs: "0.25rem",
-    sm: "0.5rem",
-    md: "1rem",
-    lg: "1.5rem",
+    xs: "var(--ui-space-1)",
+    sm: "var(--ui-space-2)",
+    md: "var(--ui-space-4)",
+    lg: "var(--ui-space-6)",
   },
   radii: {
-    sm: "6px",
-    md: "10px",
-    lg: "14px",
+    sm: "var(--ui-radius-sm)",
+    md: "var(--ui-radius)",
+    lg: "var(--ui-radius-md)",
   },
   glows: {
-    primary: "0 0 24px rgba(57, 211, 83, 0.28)",
-    secondary: "0 0 24px rgba(0, 209, 193, 0.24)",
-    accent: "0 0 20px rgba(255, 59, 46, 0.22)",
+    primary: "var(--kui-glow-primary)",
+    secondary: "var(--kui-glow-secondary)",
+    accent: "var(--kui-glow-accent)",
   },
 };
 

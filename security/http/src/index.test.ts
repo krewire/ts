@@ -13,6 +13,6 @@ describe("@krewire/security", () => {
   it("blocks private SSRF targets by default", () => {
     assert.throws(() => safeUrl("http://127.0.0.1:8080/admin"), /SSRF blocked/);
     assert.throws(() => safeUrl("http://169.254.169.254/latest/meta-data"), /SSRF blocked/);
-    assert.equal(safeUrl("https://go.krewire.com/core/errors").hostname, "go.krewire.com");
+    assert.equal(safeUrl("https://pkg.krewire.com/core/errors").hostname, "pkg.krewire.com/go");
   });
 });

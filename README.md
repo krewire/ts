@@ -2,7 +2,7 @@
 
 > **Modular TypeScript/JavaScript libraries for the Krewire polyglot SDLC ecosystem.**
 
-While [Krewire Go](https://github.com/krewire/go) (`go.krewire.com/*`) serves as the primary systems and backend foundation, `krewire/ts` (`@krewire/*`) provides lightweight, zero-dependency, tree-shakeable TypeScript/JavaScript packages for Node.js, edge runtimes, and browser clients.
+While [Krewire Go](https://github.com/krewire/go) (`pkg.krewire.com/go/*`) serves as the primary systems and backend foundation, `krewire/ts` (`@krewire/*`) provides lightweight, zero-dependency, tree-shakeable TypeScript/JavaScript packages for Node.js, edge runtimes, and browser clients.
 
 ## Design Philosophy
 

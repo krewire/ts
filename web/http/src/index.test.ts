@@ -5,7 +5,7 @@ import { HttpClient } from "./index.ts";
 describe("@krewire/http", () => {
   it("performs typed JSON GET and blocks SSRF", async () => {
     const client = new HttpClient({
-      baseUrl: "https://go.krewire.com",
+      baseUrl: "https://pkg.krewire.com",
       fetchImpl: async () =>
         new Response(JSON.stringify({ status: "ok" }), {
           status: 200,

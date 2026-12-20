@@ -10,7 +10,7 @@ export interface DesignTokens {
  *
  * Values are intentionally not declared here. Every entry resolves to a
  * custom property owned by the unified Krewire UI design system
- * (`go.krewire.com/ui/styles`), which keeps Go, TypeScript, and every
+ * (`pkg.krewire.com/go/ui/styles`), which keeps Go, TypeScript, and every
  * workload on a single source of truth.
  */
 export const defaultTokens: DesignTokens = {

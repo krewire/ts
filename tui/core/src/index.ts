@@ -67,11 +67,15 @@ export class App {
   }
 
   printHelp(): void {
-    this.write(`${bold(this.name)} — ${this.summary}`);
+    const title = `${this.name} — ${this.summary}`;
+    const bar = "─".repeat(title.length + 4);
+    this.write(` ╭${bar}╮`);
+    this.write(` │ ${cyan("◈")} ${bold(title)} │`);
+    this.write(` ╰${bar}╯`);
     this.write("");
-    this.write(dim("Commands:"));
+    this.write(` ${dim("COMMANDS")}`);
     for (const cmd of this.commands.values()) {
-      this.write(`  ${cyan(cmd.name.padEnd(14))} ${cmd.summary}`);
+      this.write(`   ${cyan("▸")} ${bold(cmd.name.padEnd(14))} ${cmd.summary}`);
     }
   }
 }

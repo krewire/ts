@@ -24,6 +24,19 @@ export const green = (s: string, color = supportsColor()): string => style(s, "3
 export const yellow = (s: string, color = supportsColor()): string => style(s, "33", color);
 export const red = (s: string, color = supportsColor()): string => style(s, "31", color);
 export const cyan = (s: string, color = supportsColor()): string => style(s, "36", color);
+export const white = (s: string, color = supportsColor()): string => style(s, "37", color);
+export const gray = (s: string, color = supportsColor()): string => style(s, "90", color);
+export const brightGreen = (s: string, color = supportsColor()): string => style(s, "92", color);
+export const brightCyan = (s: string, color = supportsColor()): string => style(s, "96", color);
+
+export function rgb(text: string, r: number, g: number, b: number, color = supportsColor()): string {
+  return style(text, `38;2;${r};${g};${b}`, color);
+}
+
+/** Canonical Krewire brand RGB values for true-color terminals. */
+export const BRAND_GREEN: readonly [number, number, number] = [57, 211, 83];
+export const BRAND_CYAN: readonly [number, number, number] = [0, 209, 193];
+export const BRAND_ACCENT: readonly [number, number, number] = [255, 59, 46];
 
 export function wrap(text: string, width: number): string[] {
   if (width <= 0) return [text];

@@ -64,3 +64,35 @@ export function button(label: string, variant: "primary" | "ghost" = "primary"):
     label,
   );
 }
+
+/** Renders a futuristic spotlight-enabled surface card. */
+export function card(title: string, ...children: Child[]): VNode {
+  return el(
+    "article",
+    { class: cx(kuiClass("card"), "card") },
+    el("h3", { class: kuiClass("card-title") }, title),
+    ...children,
+  );
+}
+
+/** Renders a compact HUD telemetry stat card. */
+export function statCard(label: string, value: string, trend?: string): VNode {
+  const nodes: Child[] = [
+    el("span", { class: "stat-label" }, label),
+    el("strong", { class: "stat-value" }, value),
+  ];
+  if (trend) {
+    nodes.push(el("span", { class: "stat-trend" }, trend));
+  }
+  return el("div", { class: cx(kuiClass("stat"), "stat-card") }, ...nodes);
+}
+
+/** Renders a canonical Krewire status badge. */
+export function badge(label: string, variant: "neutral" | "success" | "info" | "danger" = "neutral"): VNode {
+  return el(
+    "span",
+    { class: cx(kuiClass("badge"), kuiClass(`badge-${variant}`)) },
+    el("span", { class: kuiClass("badge-dot"), "aria-hidden": "true" }),
+    label,
+  );
+}

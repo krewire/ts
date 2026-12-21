@@ -1,0 +1,13 @@
+declare const P: string;
+declare const root: Window & typeof globalThis & { document: Document; __kuiObserver?: boolean; __kuiLang?: string };
+declare const behaviors: Record<string, (target: Document | Element) => void>;
+declare const directives: Array<(el: Element, scope: Record<string, unknown>) => void>;
+declare const api: Record<string, unknown> & { prefix: string; version: string; init: (scope?: Document | Element) => void };
+declare function qsa(scope: Document | Element | null | undefined, sel: string): Element[];
+declare function bound(el: Element, key: string): boolean;
+declare const stores: Record<string, unknown>;
+declare const dataFactories: Record<string, () => unknown>;
+declare function createEffect(fn: () => void): void;
+declare function evaluate(expr: string, scope: Record<string, unknown>, el: Element, extra?: Record<string, unknown>): unknown;
+declare function initReactiveScope(el: Element): void;
+declare function applyDirectives(el: Element, scope: Record<string, unknown>): void;

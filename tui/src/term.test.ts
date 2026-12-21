@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { bold, sanitize, supportsColor, wrap } from "./index.ts";
+import { bold, sanitize, supportsColor, wrap } from "./term.ts";
 
 describe("@krewire/tui-term", () => {
   it("sanitizes ANSI and control sequences", () => {

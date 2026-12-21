@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { cx, kuiClass, toCssVars } from "./index.ts";
+import { cx, kuiClass, toCssVars } from "./styles.ts";
 
 describe("@krewire/ui-styles", () => {
   it("joins scoped class names and emits CSS variables", () => {

@@ -7,7 +7,7 @@ import {
   createSignal,
   easeOutCubic,
   reactive,
-} from "./index.ts";
+} from "./runtime.ts";
 
 describe("@krewire/ui-runtime", () => {
   it("tracks signals and reactive proxy updates", async () => {

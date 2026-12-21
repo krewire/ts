@@ -1,0 +1,26 @@
+{
+  "name": "@krewire/tui",
+  "version": "0.1.0",
+  "description": "Lightweight TypeScript TUI/CLI command router, prompts, terminal styling, and text wrapping",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./prompt": {
+      "types": "./dist/prompt.d.ts",
+      "import": "./dist/prompt.js"
+    },
+    "./term": {
+      "types": "./dist/term.d.ts",
+      "import": "./dist/term.js"
+    }
+  },
+  "dependencies": {
+    "@krewire/errors": "0.1.0"
+  }
+}

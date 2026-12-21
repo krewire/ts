@@ -1,5 +1,5 @@
 import { createError } from "@krewire/errors";
-import { cx, kuiClass } from "@krewire/ui-styles";
+import { cx, kuiClass } from "./styles.ts";
 
 export type AttrValue = string | number | boolean | undefined | null;
 export type Child = string | VNode | Array<string | VNode>;

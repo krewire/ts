@@ -8,13 +8,13 @@
     "web/*",
     "ai/*",
     "mcp/*",
-    "tui/*",
-    "ui/*"
+    "tui",
+    "ui"
   ],
   "scripts": {
     "build": "tsc -b",
     "test": "node --test \"*/**/*.test.ts\"",
-    "clean": "rm -rf */*/dist *.tsbuildinfo */*/*.tsbuildinfo"
+    "clean": "rm -rf */dist */*/dist *.tsbuildinfo */*.tsbuildinfo */*/*.tsbuildinfo"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

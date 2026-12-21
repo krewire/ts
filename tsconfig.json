@@ -10,10 +10,7 @@
     { "path": "web/http" },
     { "path": "ai/core" },
     { "path": "mcp/client" },
-    { "path": "tui/term" },
-    { "path": "tui/core" },
-    { "path": "ui/styles" },
-    { "path": "ui/core" },
-    { "path": "ui/runtime" }
+    { "path": "tui" },
+    { "path": "ui" }
   ]
 }

@@ -10,7 +10,7 @@ import {
   sanitize,
   white,
   yellow,
-} from "@krewire/tui-term";
+} from "./term.ts";
 
 export interface PromptOption {
   value: string;

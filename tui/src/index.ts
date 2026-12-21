@@ -1,5 +1,5 @@
 import { createError } from "@krewire/errors";
-import { bold, cyan, dim } from "@krewire/tui-term";
+import { bold, cyan, dim } from "./term.ts";
 
 export * from "./prompt.ts";
 

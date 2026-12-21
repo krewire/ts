@@ -1,4 +1,4 @@
-import { createError } from "@krewire/errors";
+import { createError } from "@krewire/core/errors";
 import { cx, kuiClass } from "./styles.ts";
 
 export type AttrValue = string | number | boolean | undefined | null;

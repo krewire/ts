@@ -5,7 +5,7 @@
     "outDir": "dist"
   },
   "references": [
-    { "path": "../core/errors" }
+    { "path": "../core" }
   ],
   "include": ["src/**/*.ts"],
   "exclude": ["src/**/*.test.ts"]

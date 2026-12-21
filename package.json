@@ -3,18 +3,18 @@
   "private": true,
   "type": "module",
   "workspaces": [
-    "core/*",
-    "security/*",
-    "web/*",
-    "ai/*",
-    "mcp/*",
+    "core",
+    "security",
+    "web",
+    "ai",
+    "mcp",
     "tui",
     "ui"
   ],
   "scripts": {
     "build": "tsc -b",
-    "test": "node --test \"*/**/*.test.ts\"",
-    "clean": "rm -rf */dist */*/dist *.tsbuildinfo */*.tsbuildinfo */*/*.tsbuildinfo"
+    "test": "node --test \"*/src/*.test.ts\"",
+    "clean": "rm -rf */dist *.tsbuildinfo */*.tsbuildinfo"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

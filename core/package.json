@@ -1,0 +1,16 @@
+{
+  "name": "@krewire/core",
+  "version": "0.1.0",
+  "description": "Zero-dependency Krewire TypeScript core kernel: config, env, errors, and structured logging",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./config": { "types": "./dist/config.d.ts", "import": "./dist/config.js" },
+    "./env": { "types": "./dist/env.d.ts", "import": "./dist/env.js" },
+    "./errors": { "types": "./dist/errors.d.ts", "import": "./dist/errors.js" },
+    "./log": { "types": "./dist/log.d.ts", "import": "./dist/log.js" }
+  }
+}

@@ -1,4 +1,4 @@
-import { createError } from "@krewire/errors";
+import { createError } from "@krewire/core/errors";
 import { bold, cyan, dim } from "./term.ts";
 
 export * from "./prompt.ts";

@@ -1,15 +1,11 @@
 {
   "files": [],
   "references": [
-    { "path": "core/config" },
-    { "path": "core/errors" },
-    { "path": "core/env" },
-    { "path": "core/log" },
-    { "path": "security/http" },
-    { "path": "security/validation" },
-    { "path": "web/http" },
-    { "path": "ai/core" },
-    { "path": "mcp/client" },
+    { "path": "core" },
+    { "path": "security" },
+    { "path": "web" },
+    { "path": "ai" },
+    { "path": "mcp" },
     { "path": "tui" },
     { "path": "ui" }
   ]

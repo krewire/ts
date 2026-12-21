@@ -1,0 +1,16 @@
+{
+  "name": "@krewire/web",
+  "version": "0.1.0",
+  "description": "Zero-dependency Krewire TypeScript web and HTTP client utilities",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }
+  },
+  "dependencies": {
+    "@krewire/core": "0.1.0",
+    "@krewire/security": "0.1.0"
+  }
+}

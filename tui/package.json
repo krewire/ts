@@ -21,6 +21,6 @@
     }
   },
   "dependencies": {
-    "@krewire/errors": "0.1.0"
+    "@krewire/core": "0.1.0"
   }
 }

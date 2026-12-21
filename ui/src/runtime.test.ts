@@ -9,7 +9,7 @@ import {
   reactive,
 } from "./runtime.ts";
 
-describe("@krewire/ui-runtime", () => {
+describe("@krewire/ui/runtime", () => {
   it("tracks signals and reactive proxy updates", async () => {
     const [count, setCount] = createSignal(1);
     const state = reactive({ label: "init" });
@@ -30,7 +30,7 @@ describe("@krewire/ui-runtime", () => {
 
   it("compiles deterministic runtime banner", () => {
     const banner = compileRuntimeBanner("kui-", ["modal", "toggle", "fx"]);
-    assert.equal(banner, "/* @krewire/ui-runtime prefix=kui- behaviors=fx,modal,toggle */");
+    assert.equal(banner, "/* @krewire/ui/runtime prefix=kui- behaviors=fx,modal,toggle */");
   });
 
   it("computes bounded card spotlight and 3D tilt metrics", () => {

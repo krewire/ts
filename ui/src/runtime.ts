@@ -88,5 +88,5 @@ export type BehaviorName = "toggle" | "tabs" | "modal" | "dropdown" | "toast" | 
 
 export function compileRuntimeBanner(prefix = "kui-", behaviors: BehaviorName[] = ["toggle", "tabs", "modal", "theme", "fx"]): string {
   const list = [...new Set(behaviors)].sort().join(",");
-  return `/* @krewire/ui-runtime prefix=${prefix} behaviors=${list} */`;
+  return `/* @krewire/ui/runtime prefix=${prefix} behaviors=${list} */`;
 }

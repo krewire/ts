@@ -2,7 +2,7 @@ import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { bold, sanitize, supportsColor, wrap } from "./term.ts";
 
-describe("@krewire/tui-term", () => {
+describe("@krewire/tui/term", () => {
   it("sanitizes ANSI and control sequences", () => {
     assert.equal(sanitize("\x1b[31mhello\x1b[0m\x1b]0;title\x07"), "hello");
   });

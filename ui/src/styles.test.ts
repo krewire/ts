@@ -2,7 +2,7 @@ import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { cx, kuiClass, toCssVars } from "./styles.ts";
 
-describe("@krewire/ui-styles", () => {
+describe("@krewire/ui/styles", () => {
   it("joins scoped class names and emits CSS variables", () => {
     assert.equal(cx(kuiClass("btn"), false, "primary"), "kui-btn primary");
     const css = toCssVars();

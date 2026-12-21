@@ -41,6 +41,6 @@ npm test
 
 - [docs/index.md](docs/index.md) — Documentation hub
 - [docs/getting-started.md](docs/getting-started.md) — Quick start
-- [docs/modules.md](docs/modules.md) — Package reference
+- [docs/modules/index.md](docs/modules/index.md) — Package reference
 - [AGENTS.md](AGENTS.md) — AI agent guide
 - [llms.txt](llms.txt) — Compact LLM context index

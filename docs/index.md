@@ -5,7 +5,7 @@ Welcome to the documentation for **`@krewire/*`**, the zero-dependency ESM TypeS
 ## Guides
 
 - [Getting Started](getting-started.md) — Registry setup, building, and running tests
-- [Module Reference](modules.md) — All 8 packages and subpath exports
+- [Module Reference](modules/index.md) — All 8 packages and subpath exports
 
 ## Architecture
 

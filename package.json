@@ -10,7 +10,8 @@
     "mcp",
     "tui",
     "ui",
-    "test"
+    "test",
+    "app"
   ],
   "scripts": {
     "build": "tsc -b",

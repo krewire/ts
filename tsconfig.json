@@ -1,12 +1,29 @@
 {
   "files": [],
   "references": [
-    { "path": "core" },
-    { "path": "security" },
-    { "path": "web" },
-    { "path": "ai" },
-    { "path": "mcp" },
-    { "path": "tui" },
-    { "path": "ui" }
+    {
+      "path": "core"
+    },
+    {
+      "path": "security"
+    },
+    {
+      "path": "web"
+    },
+    {
+      "path": "ai"
+    },
+    {
+      "path": "mcp"
+    },
+    {
+      "path": "tui"
+    },
+    {
+      "path": "ui"
+    },
+    {
+      "path": "test"
+    }
   ]
 }

@@ -1,6 +1,6 @@
 # Krewire TypeScript Libraries (llms.txt)
 
-> Layer 5 Krewire Libraries: 8 flat zero-dependency ESM TypeScript packages (`@krewire/*`, Node >= 22, MIT).
+> Layer 5 Krewire Libraries: 9 flat zero-dependency ESM TypeScript packages (`@krewire/*`, Node >= 22, MIT).
 
 ## Packages
 - `@krewire/core` (`core/`): `.`, `./config`, `./env`, `./errors`, `./log`
@@ -11,6 +11,7 @@
 - `@krewire/ui` (`ui/`): `.`, `./styles`, `./runtime`
 - `@krewire/tui` (`tui/`): `.`, `./prompt`, `./term`
 - `@krewire/test` (`test/`): BDD suites and fluent assertions
+- `@krewire/app` (`app/`): composite application runtime (`createApp`, `KrewireApp`, `Container`, `HttpKernel`)
 
 ## Commands
 - `npm install --no-audit --no-fund`

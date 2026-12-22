@@ -1,8 +1,9 @@
 # TypeScript Module Reference
 
-All 8 workspace packages in `krewire/ts`:
+All 9 workspace packages in `krewire/ts`:
 
 - [`@krewire/ai`](ai.md) (`ai/`)
+- [`@krewire/app`](app.md) (`app/`)
 - [`@krewire/core`](core.md) (`core/`)
 - [`@krewire/mcp`](mcp.md) (`mcp/`)
 - [`@krewire/security`](security.md) (`security/`)

@@ -1,8 +1,8 @@
 # Krewire TypeScript Libraries (`@krewire/*`)
 
-> Layer 5 **Krewire Libraries** — 8 flat, zero-dependency ESM TypeScript workspace packages structured as `ts/<module>/`, MIT licensed.
+> Layer 5 **Krewire Libraries** — 9 flat, zero-dependency ESM TypeScript workspace packages structured as `ts/<module>/`, MIT licensed.
 
-## Packages (8 npm workspaces)
+## Packages (9 npm workspaces)
 
 | Package | Directory | Subpath Exports | Description |
 |---|---|---|---|
@@ -14,6 +14,7 @@
 | `@krewire/ui` | `ui/` | `.`, `./styles`, `./runtime` | UI element builders, design tokens, CSS helpers, and browser reactive runtime |
 | `@krewire/tui` | `tui/` | `.`, `./prompt`, `./term` | CLI/TUI router, interactive prompts, ANSI styling, sanitization, and wrapping |
 | `@krewire/test` | `test/` | `.` | Vitest/Pest-style BDD test suite and fluent assertions |
+| `@krewire/app` | `app/` | `.` | Composite application runtime unifying `@krewire/core`, `@krewire/tui`, `@krewire/ui`, and `@krewire/test` |
 
 ## Installation
 

@@ -15,3 +15,7 @@ Global rules and Git invariants live in root `../AGENTS.md` and `../CONVENTIONS.
 ```bash
 npm run build && npm test
 ```
+
+## Closing Replies
+
+- End every task reply with a concise, actionable **Next Steps** recommendation (1–3 concrete follow-ups relevant to the completed work).

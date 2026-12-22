@@ -88,8 +88,8 @@ export function initPreloader(
   let pct = 18;
   let shown = false;
   let finished = false;
-  let tick: number | undefined;
-  let timers: number[] = [];
+  let tick: ReturnType<typeof setInterval> | number | undefined;
+  let timers: Array<ReturnType<typeof setTimeout> | number> = [];
 
   if (doc.readyState === "complete") {
     hideNow();
@@ -121,7 +121,7 @@ export function initPreloader(
   if (delayMs > 0) {
     hideNow();
     const showTimer = win.setTimeout?.(reveal, delayMs);
-    if (typeof showTimer === "number") timers.push(showTimer);
+    if (showTimer !== undefined) timers.push(showTimer);
   } else {
     reveal();
   }
@@ -129,7 +129,7 @@ export function initPreloader(
   const dismiss = () => {
     if (finished) return;
     finished = true;
-    if (tick !== undefined) win.clearInterval?.(tick);
+    if (tick !== undefined) win.clearInterval?.(tick as number);
     if (!shown) {
       hideNow();
       return;
@@ -140,7 +140,7 @@ export function initPreloader(
     const hideTimer = win.setTimeout?.(() => {
       hideNow();
     }, exitDelay);
-    if (typeof hideTimer === "number") timers.push(hideTimer);
+    if (hideTimer !== undefined) timers.push(hideTimer);
   };
 
   const scheduleDismiss = () => {
@@ -152,23 +152,19 @@ export function initPreloader(
       return;
     }
     const t = win.setTimeout?.(dismiss, wait);
-    if (typeof t === "number") timers.push(t);
+    if (t !== undefined) timers.push(t);
   };
 
   const failsafe = win.setTimeout?.(dismiss, maxWait);
-  if (typeof failsafe === "number") timers.push(failsafe);
+  if (failsafe !== undefined) timers.push(failsafe);
 
   const onLoad = () => scheduleDismiss();
-  if (doc.readyState === "complete") {
-    scheduleDismiss();
-  } else {
-    win.addEventListener?.("load", onLoad, { once: true });
-  }
+  win.addEventListener?.("load", onLoad, { once: true });
 
   return () => {
     finished = true;
-    if (tick !== undefined) win.clearInterval?.(tick);
-    timers.forEach((t) => win.clearTimeout?.(t));
+    if (tick !== undefined) win.clearInterval?.(tick as number);
+    timers.forEach((t) => win.clearTimeout?.(t as number));
     timers = [];
     win.removeEventListener?.("load", onLoad);
   };

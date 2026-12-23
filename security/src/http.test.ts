@@ -13,6 +13,17 @@ describe("@krewire/security", () => {
   it("blocks private SSRF targets by default", () => {
     assert.throws(() => safeUrl("http://127.0.0.1:8080/admin"), /SSRF blocked/);
     assert.throws(() => safeUrl("http://169.254.169.254/latest/meta-data"), /SSRF blocked/);
-    assert.equal(safeUrl("https://pkg.krewire.com/core/errors").hostname, "pkg.krewire.com");
+    assert.throws(() => safeUrl("http://[::1]:8080/healthz"), /SSRF blocked/);
+    assert.throws(() => safeUrl("http://LOCALHOST/admin"), /SSRF blocked/);
+  });
+
+  it("normalizes hostnames independently of URL path components", () => {
+    const withoutPath = safeUrl("https://pkg.krewire.com");
+    assert.equal(withoutPath.hostname, "pkg.krewire.com");
+    assert.equal(withoutPath.pathname, "/");
+
+    const withPath = safeUrl("https://PKG.KREWIRE.COM/core/errors");
+    assert.equal(withPath.hostname, "pkg.krewire.com");
+    assert.equal(withPath.pathname, "/core/errors");
   });
 });

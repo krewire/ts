@@ -20,6 +20,11 @@ export function safePath(root: string, target: string): string {
 
 const PRIVATE_HOSTS = new Set(["localhost", "127.0.0.1", "::1", "0.0.0.0", "169.254.169.254"]);
 
+/**
+ * isPrivateHost checks whether a URL hostname resolves to a private, loopback,
+ * or link-local target. Hostnames are normalized to lowercase with surrounding
+ * IPv6 brackets removed.
+ */
 export function isPrivateHost(hostname: string): boolean {
   const host = hostname.toLowerCase().replace(/^\[|\]$/g, "");
   if (PRIVATE_HOSTS.has(host) || host.endsWith(".local") || host.endsWith(".internal")) {

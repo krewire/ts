@@ -5,6 +5,7 @@ import { render, type VNode } from "@krewire/ui";
 import { Container } from "./container.js";
 import { HttpKernel, type Middleware, type RouteHandler } from "./http.js";
 
+export { adaptRequest, unauthorizedEnvelope, type AdapterResult, type HttpAdapterRequest } from "./adapter.js";
 export { Container } from "./container.js";
 export { HttpKernel, type Middleware, type RouteHandler } from "./http.js";
 export { describe, el, expect, it, render, test, TuiApp, type VNode } from "./bridges.js";

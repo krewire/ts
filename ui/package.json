@@ -1,6 +1,6 @@
 {
   "name": "@krewire/ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Zero-dependency Krewire UI element builder, design tokens, CSS helpers, and browser reactive runtime",
   "type": "module",
   "license": "MIT",
@@ -21,6 +21,6 @@
     }
   },
   "dependencies": {
-    "@krewire/core": "0.1.0"
+    "@krewire/core": "0.2.0"
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "@krewire/messaging",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "In-process event bus and notification envelope contracts",
   "type": "module",
   "license": "MIT",

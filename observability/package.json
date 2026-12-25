@@ -1,6 +1,6 @@
 {
   "name": "@krewire/observability",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Health check registry and metric counters for Krewire TypeScript apps",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "@krewire/data",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Repository contract and in-memory store for Krewire TypeScript apps",
   "type": "module",
   "license": "MIT",

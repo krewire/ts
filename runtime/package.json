@@ -1,6 +1,6 @@
 {
   "name": "@krewire/runtime",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Topological workgraph planner for deterministic execution",
   "type": "module",
   "license": "MIT",

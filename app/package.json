@@ -1,6 +1,6 @@
 {
   "name": "@krewire/app",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Zero-dependency Krewire application runtime combining @krewire/* libraries, TUI, UI, and Test",
   "type": "module",
   "license": "MIT",
@@ -17,10 +17,10 @@
     "test": "node --test src/index.test.ts"
   },
   "dependencies": {
-    "@krewire/core": "0.1.0",
-    "@krewire/test": "0.1.0",
-    "@krewire/tui": "0.1.0",
-    "@krewire/ui": "0.1.0"
+    "@krewire/core": "0.2.0",
+    "@krewire/test": "0.2.0",
+    "@krewire/tui": "0.2.0",
+    "@krewire/ui": "0.2.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

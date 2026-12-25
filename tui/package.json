@@ -1,6 +1,6 @@
 {
   "name": "@krewire/tui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Lightweight TypeScript TUI/CLI command router, prompts, terminal styling, and text wrapping",
   "type": "module",
   "license": "MIT",
@@ -21,6 +21,6 @@
     }
   },
   "dependencies": {
-    "@krewire/core": "0.1.0"
+    "@krewire/core": "0.2.0"
   }
 }

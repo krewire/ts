@@ -1,0 +1,19 @@
+{
+  "name": "@krewire/data",
+  "version": "0.1.0",
+  "description": "Repository contract and in-memory store for Krewire TypeScript apps",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "test": "node --test src/*.test.ts"
+  }
+}

@@ -4,7 +4,7 @@ import {
   readBridgeContext,
   type KrewireBridgeContext,
   type KrewireErrorEnvelope,
-} from "../../core/src/bridge.ts";
+} from "@krewire/core/bridge";
 
 export interface HttpAdapterRequest {
   headers: Record<string, string | undefined>;

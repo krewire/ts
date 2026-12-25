@@ -1,39 +1,35 @@
 # Krewire TypeScript Libraries (`@krewire/*`)
 
-> Layer 5 **Krewire Libraries** — 9 flat, zero-dependency ESM TypeScript workspace packages structured as `ts/<module>/`, MIT licensed.
+> Layer 5 **Krewire Libraries** — 18 flat, zero-dependency ESM TypeScript workspace packages mirroring `go/`, MIT licensed.
 
-## Packages (9 npm workspaces)
+## Packages (18 npm workspaces)
 
-| Package | Directory | Subpath Exports | Description |
-|---|---|---|---|
-| `@krewire/core` | `core/` | `.`, `./config`, `./env`, `./errors`, `./log` | Config secret expansion, env parsing, structured errors, and leveled logger |
-| `@krewire/security` | `security/` | `.`, `./http`, `./validation` | Path traversal guards (`safePath`), SSRF checks (`safeUrl`), and schema validation |
-| `@krewire/web` | `web/` | `.` | Typed JSON `HttpClient` with SSRF protection |
-| `@krewire/ai` | `ai/` | `.` | SSE event-stream parsing utilities |
-| `@krewire/mcp` | `mcp/` | `.` | JSON-RPC 2.0 MCP client |
-| `@krewire/ui` | `ui/` | `.`, `./styles`, `./runtime` | UI element builders, design tokens, CSS helpers, and browser reactive runtime |
-| `@krewire/tui` | `tui/` | `.`, `./prompt`, `./term` | CLI/TUI router, interactive prompts, ANSI styling, sanitization, and wrapping |
-| `@krewire/test` | `test/` | `.` | Vitest/Pest-style BDD test suite and fluent assertions |
-| `@krewire/app` | `app/` | `.` | Composite application runtime unifying `@krewire/core`, `@krewire/tui`, `@krewire/ui`, and `@krewire/test` |
-
-## Installation
-
-Configure the Krewire unified registry for `@krewire`:
-
-```ini
-@krewire:registry=https://pkg.krewire.com/npm/
-```
-
-```bash
-npm install @krewire/core @krewire/ui
-```
+| Package | Directory | Description |
+|---|---|---|
+| `@krewire/ai` | `ai/` | SSE event-stream parsing utilities |
+| `@krewire/app` | `app/` | Composite application runtime and framework-agnostic HTTP adapter |
+| `@krewire/async` | `async/` | Retry backoff and feature flag helpers |
+| `@krewire/cache` | `cache/` | In-memory TTL cache store |
+| `@krewire/config` | `config/` | Typed configuration loader (`defaults < overrides < env`) |
+| `@krewire/core` | `core/` | Bridge contract, config secret expansion, env parsing, errors, and logger |
+| `@krewire/data` | `data/` | Repository interface and in-memory store |
+| `@krewire/infra` | `infra/` | Declarative deployment plan and state drift diff |
+| `@krewire/mcp` | `mcp/` | JSON-RPC 2.0 MCP client |
+| `@krewire/messaging` | `messaging/` | In-process event bus and notification envelopes |
+| `@krewire/observability` | `observability/` | Health check registry and metric counters |
+| `@krewire/runtime` | `runtime/` | Deterministic DAG topological planner |
+| `@krewire/security` | `security/` | Path traversal checks (`safePath`), SSRF checks (`safeUrl`), and validation |
+| `@krewire/test` | `test/` | BDD test suite and fluent assertions (mirrors `go/testing`) |
+| `@krewire/tui` | `tui/` | CLI/TUI router, prompts, ANSI styling, and wrapping |
+| `@krewire/ui` | `ui/` | UI element builders, design tokens, CSS helpers, and reactive runtime |
+| `@krewire/util` | `util/` | Slug, pagination, and currency helpers |
+| `@krewire/web` | `web/` | Typed JSON `HttpClient` with SSRF protection |
 
 ## Build & Test
 
 Requires Node.js `>= 22.0.0`.
 
 ```bash
-npm install --no-audit --no-fund
 npm run build
 npm test
 ```

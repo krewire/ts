@@ -2,19 +2,46 @@
   "files": [],
   "references": [
     {
+      "path": "ai"
+    },
+    {
+      "path": "app"
+    },
+    {
+      "path": "async"
+    },
+    {
+      "path": "cache"
+    },
+    {
+      "path": "config"
+    },
+    {
       "path": "core"
+    },
+    {
+      "path": "data"
+    },
+    {
+      "path": "infra"
+    },
+    {
+      "path": "mcp"
+    },
+    {
+      "path": "messaging"
+    },
+    {
+      "path": "observability"
+    },
+    {
+      "path": "runtime"
     },
     {
       "path": "security"
     },
     {
-      "path": "web"
-    },
-    {
-      "path": "ai"
-    },
-    {
-      "path": "mcp"
+      "path": "test"
     },
     {
       "path": "tui"
@@ -23,10 +50,10 @@
       "path": "ui"
     },
     {
-      "path": "test"
+      "path": "util"
     },
     {
-      "path": "app"
+      "path": "web"
     }
   ]
 }
